@@ -3,17 +3,24 @@ const n1 = 10;
 const n2 = 15;
 const n3 = 20;
 const n4 = 5;
+// Check if all numbers are divisible by 5. Cache the result in a variable.
 
 // Check one: add up to 50
 // This is a fairly simple operation using
 // arithmetic operators and a comparison.
 const isSum50 = n1 + n2 + n3 + n4 == 50;
 
+const isdiv5 = (n1 % 5) + (n2 % 5) + (n3 % 5) + (n4 % 5) == 0;
+
 // Check two: at least two odd numbers
 // Here, we use modulus to check if something is odd.
 // Since % 2 is 0 if even and 1 if odd, we can use
 // arithmetic to count the total number of odd numbers.
 const isTwoOdd = (n1 % 2) + (n2 % 2) + (n3 % 2) + (n4 % 2) >= 2;
+
+const distance = 1500; // miles
+const budget = 175; // dollars
+const fuelCostPerGallon = 3;
 
 // Check three: no number larger than 25
 // This time, we use the OR operator to check
